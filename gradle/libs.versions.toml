@@ -1,0 +1,136 @@
+[versions]
+agp = "8.12.0"
+kotlin = "2.0.21"
+coreKtx = "1.16.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+lifecycleRuntimeKtx = "2.9.2"
+activityCompose = "1.10.1"
+composeBom = "2025.02.00"
+
+androidNetworking = "1.0.2"
+cameraCore = "1.4.1"
+coilGif = "3.0.0-rc01"
+composeWebview = "0.33.6"
+constraintlayoutCompose = "1.1.0"
+floatingBubbleView = "0.6.5"
+foundation = "1.7.8"
+gsonVersion = "2.11.0"
+haze = "0.7.3"
+hiltWork = "1.1.0-alpha01"
+kotlinxSerializationJson = "1.7.3"
+rootEncoder = "2.3.2" #don't update it
+media3Exoplayer = "1.5.0"
+roomRuntime = "2.6.1"
+roomCompiler = "2.6.1"
+rtcAndroidSdk = "0.1.37"
+rtplibrary = "2.2.4"
+tvMaterial = "1.0.0"
+workRuntimeKtx = "2.10.0"
+zxing-core-version = "3.4.1"
+drawbox = "1.0.3"
+hbrecorder = "3.0.7"
+materialIconsExtended = "1.7.8"
+nanohttpd = "2.3.1"
+navigationCompose = "2.8.8"
+kotlinxCoroutinesCore = "1.9.0"
+accompanistPermissions = "0.31.3-beta"
+scrcast = "0.3.0"
+zxingAndroidEmbedded = "4.3.0"
+coilCompose = "2.5.0"
+dagger-hilt = "2.51.1"
+datastore-ver = "1.0.0"
+lottie-compose = "6.4.1"
+hiltNavigationCompose = "1.2.0"
+composeAnimation = "1.7.8"
+lifecycleService = "2.8.7"
+ktorClientCore = "2.3.13"
+playServicesLocation = "21.3.0"
+floatingWindowVersion = "1.0"
+accompanistSystemuicontroller = "0.27.0"
+kotlin-ksp = "2.0.21-1.0.28"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+
+coil-compose = { module = "io.coil-kt:coil-compose", version.ref = "coilCompose" }
+androidx-hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hiltNavigationCompose" }
+lottie-compose = { module = "com.airbnb.android:lottie-compose", version.ref = "lottie-compose" }
+hilt = { group = "com.google.dagger", name = "hilt-android", version.ref = "dagger-hilt" }
+compiler-hilt = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "dagger-hilt" }
+datastore = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore-ver" }
+
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinxCoroutinesCore" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutinesCore" }
+accompanist-permissions = { module = "com.google.accompanist:accompanist-permissions", version.ref = "accompanistPermissions" }
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycleRuntimeKtx" }
+lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycleRuntimeKtx" }
+nanohttpd = { module = "org.nanohttpd:nanohttpd", version.ref = "nanohttpd" }
+scrcast = { module = "dev.bmcreations:scrcast", version.ref = "scrcast" }
+zxing-android-embedded = { module = "com.journeyapps:zxing-android-embedded", version.ref = "zxingAndroidEmbedded" }
+
+androidx-lifecycle-viewmodel-ktx = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "materialIconsExtended" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
+androidx-compose-animation = { group = "androidx.compose.animation", name = "animation", version.ref = "composeAnimation" }
+
+coil-gif = { module = "io.coil-kt:coil-gif", version.ref = "coilCompose" }
+haze = { module = "dev.chrisbanes.haze:haze", version.ref = "haze" }
+haze-materials = { module = "dev.chrisbanes.haze:haze-materials", version.ref = "haze" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+rtc-android-sdk = { module = "live.videosdk:rtc-android-sdk", version.ref = "rtcAndroidSdk" }
+zxing-core = { module = "com.google.zxing:core", version.ref = "zxing-core-version" }
+drawbox = { module = "io.ak1:drawbox", version.ref = "drawbox" }
+hbrecorder = { module = "com.github.HBiSoft:HBRecorder", version.ref = "hbrecorder" }
+
+androidx-media3-exoplayer = { module = "androidx.media3:media3-exoplayer", version.ref = "media3Exoplayer" }
+androidx-media3-exoplayer-dash = { module = "androidx.media3:media3-exoplayer-dash", version.ref = "media3Exoplayer" }
+androidx-media3-rtmp = { module = "androidx.media3:media3-datasource-rtmp", version.ref = "media3Exoplayer" }
+androidx-media3-rtsp = { module = "androidx.media3:media3-exoplayer-rtsp", version.ref = "media3Exoplayer" }
+androidx-media3-ui = { module = "androidx.media3:media3-ui", version.ref = "media3Exoplayer" }
+
+androidx-camera-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "cameraCore" }
+androidx-camera-core = { module = "androidx.camera:camera-core", version.ref = "cameraCore" }
+androidx-camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "cameraCore" }
+androidx-camera-view = { module = "androidx.camera:camera-view", version.ref = "cameraCore" }
+
+floating-bubble-view = { module = "io.github.torrydo:floating-bubble-view", version.ref = "floatingBubbleView" }
+floating-window = { module = "com.github.only52607:compose-floating-window", version.ref = "floatingWindowVersion"}
+#extra-sources = { module = "com.github.pedroSG94.RootEncoder:extra-sources", version.ref = "rootEncoder" }
+google-gson = { module = "com.google.code.gson:gson", version.ref = "gsonVersion" }
+root-encoder = { module = "com.github.pedroSG94.RootEncoder:library", version.ref = "rootEncoder" }
+
+android-networking = { module = "com.amitshekhar.android:android-networking", version.ref = "androidNetworking" }
+androidx-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "foundation" }
+androidx-hilt-compiler = { module = "androidx.hilt:hilt-compiler", version.ref = "hiltWork" }
+androidx-hilt-work = { module = "androidx.hilt:hilt-work", version.ref = "hiltWork" }
+androidx-work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", version.ref = "workRuntimeKtx" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "roomCompiler" }
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "roomRuntime" }
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "roomRuntime" }
+compose-webview = { module = "io.github.kevinnzou:compose-webview", version.ref = "composeWebview" }
+androidx-constraintlayout-compose = { module = "androidx.constraintlayout:constraintlayout-compose", version.ref = "constraintlayoutCompose" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+daggerHiltApp = { id = "com.google.dagger.hilt.android", version.ref = "dagger-hilt" }
+kotlin-ksp = { id = "com.google.devtools.ksp", version.ref = "kotlin-ksp" }
+

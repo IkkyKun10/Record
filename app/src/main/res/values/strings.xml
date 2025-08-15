@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Rekam</string>
+    <string name="accessibility_service_label">Senpress Accessibility</string>
+    <string name="title_activity_content">ContentActivity</string>
+    <string name="title_activity_full_camera">FullCameraActivity</string>
+    <string name="update_confirm_desc">Apakah anda yakin untuk melakukan update pada aplikasi ini?</string>
+    <string name="update_confirm_title">Update Aplikasi Senpress</string>
+    <string name="penyiar">Live Broadcast</string>
+    <string name="pengamat">Viewer</string>
+    <string name="notificationTitle">VideoSDK RTC is Sharing Screen</string>
+</resources>

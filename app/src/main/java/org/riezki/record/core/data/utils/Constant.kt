@@ -1,0 +1,27 @@
+package org.riezki.record.core.data.utils
+
+object Constant {
+    const val ACTION_SERVICE_START = "ACTION_SERVICE_START"
+    const val ACTION_SERVICE_STOP = "ACTION_SERVICE_STOP"
+    const val COUNTER_RECORD_STATE = "COUNTER_RECORD_STATE"
+
+    const val ACTION_START_STREAMING = "ACTION_START_STREAMING"
+    const val ACTION_STOP_STREAMING = "ACTION_STOP_STREAMING"
+
+    const val ACTION_VIDEO_SDK_STREAM_START = "ACTION_VIDEO_SDK_STREAM_START"
+    const val ACTION_VIDEO_SDK_STREAM_STOP = "ACTION_VIDEO_SDK_STREAM_STOP"
+
+    const val CLICK_REQUEST_CODE = 100
+    const val CANCEL_REQUEST_CODE = 101
+    const val STOP_REQUEST_CODE = 102
+
+    const val NOTIFICATION_CHANNEL_ID = "RECORDING_NOTIFICATION_ID"
+    const val NOTIFICATION_CHANNEL_NAME = "Screen Recording Channel"
+    const val NOTIFICATION_ID = 10
+
+    const val AUDIO_DEFAULT = "Default"
+    const val AUDIO_MIC = "Microphone"
+
+    const val SEND_LOCATION_WORKER = "SEND_LOCATION_WORKER"
+    const val RUNTIME_WORKER = "RUNTIME_WORKER"
+}
