@@ -807,7 +807,8 @@ fun NavigationMain(
                     onRtmpUrlChange = onRtmpUrlChange,
                     dataVideoFilesState = dataVideoFilesState,
                     refreshVideoFiles = onEvent,
-                    isStreamingState = isStreamingState
+                    isStreamingState = isStreamingState,
+                    dissmissFileManagerScreen = onEvent
                 )
             }
             composable<Route.RtmpPage> {

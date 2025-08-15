@@ -112,6 +112,7 @@ fun SharedTransitionScope.RecordPageScreen(
     dataVideoFilesState: List<FileInfoDomain>,
     refreshVideoFiles: (ActionEvent) -> Unit,
     isStreamingState: Boolean,
+    dissmissFileManagerScreen: (ActionEvent) -> Unit
 ) {
     val scope = rememberCoroutineScope()
 
@@ -317,6 +318,7 @@ fun SharedTransitionScope.RecordPageScreen(
         if (isShareBtnClicked) {
             Dialog(
                 onDismissRequest = {
+                    dissmissFileManagerScreen(ActionEvent.ActionShowFileManagerScreen(false))
                     isShareBtnClicked = false
                     isItemVideoClicked = false
                 },
@@ -513,6 +515,7 @@ private fun SharedTransitionScope.RecordScreenPrev() {
             dataVideoFilesState = emptyList(),
             refreshVideoFiles = {},
             isStreamingState = false,
+            dissmissFileManagerScreen = {}
         )
     }
 }
