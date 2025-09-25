@@ -50,6 +50,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import org.riezki.record.R
@@ -195,6 +196,15 @@ class RecordService : ExpandableBubbleService(), HBRecorderListener {
                         stopRecordingTimer()
                         resetTimer()
                         stopForegroundService()
+                        val intent = Intent(this@RecordService, MainActivity::class.java).apply {
+                            addFlags(
+                                Intent.FLAG_ACTIVITY_NEW_TASK or
+                                        Intent.FLAG_ACTIVITY_CLEAR_TOP or
+                                        Intent.FLAG_ACTIVITY_SINGLE_TOP
+                            )
+                            putExtra("stop_recorder", true)
+                        }
+                        startActivity(intent)
                     }
                 )
             }

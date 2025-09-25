@@ -37,7 +37,6 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.core.content.ContextCompat
-import androidx.core.content.ContextCompat.startActivity
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.flowWithLifecycle
 import androidx.lifecycle.lifecycleScope
@@ -82,6 +81,12 @@ import kotlin.jvm.java
 
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        Log.d("MainActivity", "onNewIntent received with extras: ${intent.extras}")
+        setIntent(intent)
+    }
 
     private val viewModels: MainViewModel by viewModels()
     private lateinit var workManager: WorkManager
@@ -491,6 +496,25 @@ class MainActivity : ComponentActivity() {
                             )
                         )*/
 
+                        val actionStopFromRecorder = remember(intent) {
+                            intent.extras?.getBoolean("stop_recorder") == true
+                        }
+
+                        LaunchedEffect(actionStopFromRecorder) {
+                            Log.e(
+                                "MainActivity",
+                                "LaunchedEffect: actionStopFromRecorder: $actionStopFromRecorder"
+                            )
+
+                            if (actionStopFromRecorder) {
+                                viewModels.onEvent(
+                                    ActionEvent.ActionShowFileManagerScreen(isShowed = true)
+                                )
+                                // prevent re-triggering on recomposition or next intent reads
+                                intent.removeExtra("stop_recorder")
+                            }
+                        }
+
                         NavigationMain(
                             modifier = Modifier,
                             mainState = mainState,
@@ -521,9 +545,9 @@ class MainActivity : ComponentActivity() {
                             readAudioSource = audioSource,
                             onCameraIconClick = { event ->
 //                                    viewModels.onEvent(event)
-                                viewModels.onEvent(
+                                /*viewModels.onEvent(
                                     ActionEvent.ActionShowFileManagerScreen(isShowed = false)
-                                )
+                                )*/
                                 Intent(this@MainActivity, FullCameraActivity::class.java).also {
                                     it.putExtra("isEnterToPip", true)
                                     it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)

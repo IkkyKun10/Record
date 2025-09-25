@@ -72,7 +72,16 @@ fun CameraFloatingPip(
             .aspectRatio(16f / 9)
             .fillMaxSize()
     ) {
-        val lensFacing = CameraSelector.LENS_FACING_BACK
+        val lensFacing = remember {
+            if (cameraProvider.hasCamera(CameraSelector.DEFAULT_FRONT_CAMERA)) {
+                CameraSelector.LENS_FACING_FRONT
+            } else if (cameraProvider.hasCamera(CameraSelector.DEFAULT_BACK_CAMERA)) {
+                CameraSelector.LENS_FACING_BACK
+            } else {
+                // No camera available
+                CameraSelector.LENS_FACING_BACK // Default or handle error
+            }
+        }
         val lifecycleOwner = LocalLifecycleOwner.current
         val previewView = remember {
             PreviewView(context)

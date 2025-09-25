@@ -66,10 +66,10 @@ class FullCameraActivity : ComponentActivity() {
                                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                                         updatePipParams()?.let {
                                             enterPictureInPictureMode(it)
-                                            val intentAction = Intent(Intent.ACTION_MAIN)
-                                            intentAction.addCategory(Intent.CATEGORY_HOME)
+                                            /*val intentAction = Intent(Intent.ACTION_MAIN)
+                                            intentAction.addCategory(Intent.CATEGORY_HOME)*/
 //                                            intentAction.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP
-                                            startActivity(intentAction)
+//                                            startActivity(intentAction)
                                         }
                                     }
                                 }
